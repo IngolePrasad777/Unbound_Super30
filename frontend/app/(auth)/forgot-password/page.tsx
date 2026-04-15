@@ -132,7 +132,6 @@ export default function ForgotPasswordPage() {
                 >
                   Back to Login
                 </Button>
-              </Link>
             </div>
           )}
         </div>
